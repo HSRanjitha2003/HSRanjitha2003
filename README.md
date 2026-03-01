@@ -11,10 +11,13 @@
 ✦ 𝐒𝐐𝐋 
 ✦ 𝐏**ython**
 ✦ 𝐌𝐢𝐜𝐫𝐨𝐬𝐨𝐟𝐭 𝐄𝐱𝐜𝐞𝐥 
+✦ **Tableau** 
 ✦ 𝐀𝐧𝐚𝐥𝐲𝐭𝐢𝐜𝐚𝐥 𝐓𝐡𝐢𝐧𝐤𝐢𝐧𝐠 
 ✦ 𝐩𝐫𝐨𝐛𝐥𝐞𝐦-𝐬𝐨𝐥𝐯𝐢𝐧𝐠 
 ✦ 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐬𝐤𝐢𝐥𝐥𝐬 
 ✦ 𝐏𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐒𝐤𝐢𝐥𝐥𝐬
+
+🏅 𝗛𝗮𝗰𝗸𝗲𝗿𝗥𝗮𝗻𝗸 𝗦𝗤𝗟 𝟱 𝗦𝘁𝗮𝗿 𝗚𝗼𝗹𝗱 𝗕𝗮𝗱𝗴𝗲 
 
 👨‍💻 All of my projects are available at - https://github.com/HSRanjitha2003
 
@@ -37,6 +40,8 @@ Welcome to my data analytics journey! 🚀
 ## Connect with me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/ranjitha-h-s-data-analyst) - https://www.linkedin.com/in/ranjitha-h-s-data-analyst/
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ranjithahs2212) - https://www.hackerrank.com/profile/ranjithahs2212
 
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/HSRanjitha/) - https://leetcode.com/u/HSRanjitha/
